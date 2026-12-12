@@ -1,0 +1,12 @@
+fastapi==0.115.6
+uvicorn==0.34.0
+pydantic==2.10.4
+httpx==0.28.1
+beautifulsoup4==4.12.3
+feedparser==6.0.11
+google-genai==1.2.0
+pytest==8.3.4
+# Optional heavy NLP models (enabled in GitHub Actions / Docker worker when RAM permits;
+# falls back cleanly to lightweight Python rules on Vercel 250MB serverless limit)
+# spacy==3.8.3
+# transformers==4.47.1

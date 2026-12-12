@@ -1,0 +1,8 @@
+{
+  "name": "NewsLens",
+  "description": "Contextual NSE & BSE stock news intelligence, movement detection, relevance ranking, and root cause analysis for Indian equity research.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
